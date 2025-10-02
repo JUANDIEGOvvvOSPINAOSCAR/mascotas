@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Mascotas</title>
+    <!-- Vínculo al archivo CSS -->
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+    <!-- Header y Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🐾 Mi Tienda Pet</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#quienes-somos">Quienes Somos</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero (Inicio) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bienvenido a nuestra tienda de mascotas</h1>
+            <p>El mejor lugar para consentir a tu mascota 🐶🐱</p>
+            <a href="#productos" class="btn">Ir a la Tienda</a>
+        </div>
+    </section>
+
+    <!-- Clasificaciones -->
+    <section id="productos">
+        <h2>Categorías de Productos</h2>
+        <div class="clasificacion">
+            <div class="card">
+                <img src="gato 5.jpg" alt="Juguetes para mascotas">
+                <h3>Juguetes</h3>
+                <p>Diversión asegurada para tus mascotas.</p>
+            </div>
+            <div class="card">
+                <img src="static/gato2.jpg" alt="Comida para mascotas">
+                <h3>Comida</h3>
+                <p>Alimentos nutritivos y saludables.</p>
+            </div>
+            <div class="card">
+                <img src="static/gato3.jpg" alt="Accesorios para mascotas">
+                <h3>Accesorios</h3>
+                <p>Collares, camas y más para tu mascota.</p>
+            </div>
+            <div class="card">
+                <img src="static/gato4.jpg" alt="Ropa para mascotas">
+                <h3>Ropa</h3>
+                <p>Estilo y comodidad para tu mejor amigo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quienes somos -->
+    <section id="quienes-somos">
+        <h2>Quiénes Somos</h2>
+        <div class="integrantes">
+            <div class="integrante">
+                <img src="static/gato5.jpg" alt="Integrante 1">
+                <h3>Andrea</h3>
+                <p>Amante de los gatos y encargada del área de nutrición.</p>
+            </div>
+            <div class="integrante">
+                <img src="static/gato6.jpg" alt="Integrante 2">
+                <h3>Pedro</h3>
+                <p>Especialista en accesorios y juguetes para mascotas.</p>
+            </div>
+            <div class="integrante">
+                <img src="static/gato1.jpg" alt="Integrante 3">
+                <h3>Sofía</h3>
+                <p>Apasionada por el cuidado animal y responsable de ropa y moda pet.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>¿Tienes preguntas? Escríbenos a:</p>
+        <p><strong>Email:</strong> contacto@mitiendapet.com</p>
+        <p><strong>Teléfono:</strong> +57 300 123 4567</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Mi Tienda Pet. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Script del Slider -->
+    <script>
+        const imagenes = [
+            "static/gato1.jpg",
+            "static/gato2.jpg",
+            "static/gato3.jpg",
+            "static/gato4.jpg",
+            "static/gato5.jpg",
+            "static/gato6.jpg"
+        ];
+
+        let indice = 0;
+        const hero = document.getElementById("home");
+
+        function cambiarFondo() {
+            hero.style.backgroundImage = `url('${imagenes[indice]}')`;
+            indice = (indice + 1) % imagenes.length;
+        }
+
+        setInterval(cambiarFondo, 5000); // Cambia cada 5s
+        cambiarFondo(); // Inicia con la primera imagen
+    </script>
+
+</body>
+</html>
